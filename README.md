@@ -35,7 +35,7 @@ Tablodan bir Colab bağlantısı açıp **Çalışma zamanı → Tümünü çal�
 | [sonuclar](sonuclar) | Colab çıktıları. Her sürümde özetler, tahminler, metrikler ve epoch kayıtları |
 | [gorseller](gorseller) | Her deneyin özgün PNG dosyaları |
 | [kod](kod) | Rapor grafiklerini üreten ve kayıtlı sonuçları denetleyen Python betikleri |
-| [rapor](rapor) | 11 sayfalık PDF, Typst kaynağı, kapak logosu ve rapor görselleri |
+| [rapor](rapor) | 12 sayfalık PDF, Typst kaynağı, kapak logosu ve rapor görselleri |
 | [belgeler](belgeler) | Deneylerin yorumu, bootstrap karşılaştırmaları ve sınırlılıklar |
 
 ### Yerel çalışma
